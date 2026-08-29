@@ -7,3 +7,4 @@
 ## Parenting
 
 - [How to Reward and Encourage Children Properly](parenting/how-to-reward-and-encourage-children-properly.md)
+- [Positive Phrases to Calm an Angry Child](parenting/positive-phrases-to-calm-an-angry-child.md)
