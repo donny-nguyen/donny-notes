@@ -8,3 +8,4 @@
 
 - [How to Reward and Encourage Children Properly](parenting/how-to-reward-and-encourage-children-properly.md)
 - [Positive Phrases to Calm an Angry Child](parenting/positive-phrases-to-calm-an-angry-child.md)
+- [Talking to Your Preschooler About Their School Day](parenting/talking-to-your-preschooler-about-their-school-day.md)
