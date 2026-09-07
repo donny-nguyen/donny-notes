@@ -1,5 +1,9 @@
 # Donny Notes
 
+## Health
+
+- [Emergency Room, Urgent Care, or Primary Care: Where Should You Go?](health/emergency-urgent-care-or-primary-care-where-to-go.md)
+
 ## Investment
 
 - [Learning Roadmap to Become a Stock Investor](investment/learning-roadmap-to-become-a-stock-investor.md)
