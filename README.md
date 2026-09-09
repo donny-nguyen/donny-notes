@@ -19,6 +19,7 @@
 ## Parenting
 
 - [Do Children Follow What Parents Say or What Parents Do?](parenting/do-children-follow-what-parents-say-or-what-parents-do.md)
+- [How to Build Independence by Asking Children to Help](parenting/how-to-build-independence-by-asking-children-to-help.md)
 - [How to Reward and Encourage Children Properly](parenting/how-to-reward-and-encourage-children-properly.md)
 - [5 Bad Habits in Children to Correct Early](parenting/five-bad-habits-in-children-to-correct-early.md)
 - [How to Handle a Child Who Screams, Hits, or Throws Things to Get What They Want](parenting/how-to-handle-a-child-who-screams-hits-or-throws-things-to-get-what-they-want.md)
