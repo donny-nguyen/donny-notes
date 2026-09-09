@@ -19,6 +19,7 @@
 ## Parenting
 
 - [How to Reward and Encourage Children Properly](parenting/how-to-reward-and-encourage-children-properly.md)
+- [5 Bad Habits in Children to Correct Early](parenting/five-bad-habits-in-children-to-correct-early.md)
 - [Positive Phrases to Calm an Angry Child](parenting/positive-phrases-to-calm-an-angry-child.md)
 - [Reducing Child Screen Time When Parents Are Busy](parenting/reducing-child-screen-time-when-parents-are-busy.md)
 - [Talking to Your Preschooler About Their School Day](parenting/talking-to-your-preschooler-about-their-school-day.md)
