@@ -8,6 +8,10 @@
 
 - [Learning Roadmap to Become a Stock Investor](investment/learning-roadmap-to-become-a-stock-investor.md)
 
+## Leadership
+
+- [When to Let an Employee Go: Warning Signs for Managers](leadership/when-to-let-an-employee-go-warning-signs-for-managers.md)
+
 ## Productivity
 
 - [Elon Musk's Productivity and Engineering Process](productivity/elon-musks-productivity-engineering-process.md)
