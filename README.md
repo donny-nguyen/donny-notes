@@ -18,6 +18,7 @@
 
 ## Parenting
 
+- [Florida Car Seat Rules for Kids: What Parents Need to Know](parenting/florida-car-seat-rules-for-kids.md)
 - [How to Reward and Encourage Children Properly](parenting/how-to-reward-and-encourage-children-properly.md)
 - [Positive Phrases to Calm an Angry Child](parenting/positive-phrases-to-calm-an-angry-child.md)
 - [Reducing Child Screen Time When Parents Are Busy](parenting/reducing-child-screen-time-when-parents-are-busy.md)
