@@ -16,6 +16,10 @@
 
 - [Elon Musk's Productivity and Engineering Process](productivity/elon-musks-productivity-engineering-process.md)
 
+## Technology
+
+- [iPhone Shortcut: Send a Front-Camera Photo and Precise Location When You Text a Keyword](technology/iphone-shortcut-send-photo-and-location-on-keyword-when-lost.md)
+
 ## Parenting
 
 - [Florida Car Seat Rules for Kids: What Parents Need to Know](parenting/florida-car-seat-rules-for-kids.md)
