@@ -13,6 +13,10 @@
 
 - [Learning Roadmap to Become a Stock Investor](investment/learning-roadmap-to-become-a-stock-investor.md)
 
+## Tax
+
+- [ITIN Benefits: What an ITIN Can (and Can't) Do for You](tax/itin-benefits-what-an-itin-can-and-cannot-do.md)
+
 ## Leadership
 
 - [When to Let an Employee Go: Warning Signs for Managers](leadership/when-to-let-an-employee-go-warning-signs-for-managers.md)
