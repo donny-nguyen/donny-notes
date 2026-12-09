@@ -7,6 +7,7 @@
 ## Immigration
 
 - [H-1B Transfer: When Can You Start the New Job, and Is Premium Processing Worth It?](immigration/h1b-transfer-when-can-you-start-and-premium-processing.md)
+- [I-140 Approved: Can the H-4 Spouse Start Working?](immigration/h4-ead-after-i140-approval-can-h4-spouse-work.md)
 
 ## Investment
 
