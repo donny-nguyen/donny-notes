@@ -41,6 +41,7 @@
 - [Reducing Child Screen Time When Parents Are Busy](parenting/reducing-child-screen-time-when-parents-are-busy.md)
 - [Talking to Your Preschooler About Their School Day](parenting/talking-to-your-preschooler-about-their-school-day.md)
 - [Teaching Children Politeness in Everyday Life](parenting/teaching-children-politeness-in-everyday-life.md)
+- [How to Get Children to Listen Without Hitting or Yelling: 7 Positive Discipline Techniques](parenting/how-to-get-children-to-listen-without-hitting-or-yelling.md)
 
 ## Pregnancy
 
