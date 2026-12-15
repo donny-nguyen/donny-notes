@@ -70,16 +70,30 @@ Most programs are tied to a stage of life. This table shows what a US citizen ca
 
 ```mermaid
 timeline
-    title Main benefits by age for a US citizen
-    Pregnancy : Pregnancy Medicaid : WIC for the mother
-    0-4 : Child Tax Credit : Medicaid / CHIP : WIC : Early Head Start and Head Start
-    5-17 : Public school : Child Tax Credit : School meals : Medicaid / CHIP
-    18-25 : Student loans and Pell Grants : Parent's health plan to 26 : Unemployment : Voting
-    26-61 : Unemployment : Child Tax Credit : EITC : ACA subsidies : Earn 40 work credits
+    title Any income (including higher income)
+    Pregnancy : No federal program : Employer or Marketplace insurance
+    0-4 : Child Tax Credit
+    5-17 : Public school : Child Tax Credit : Social Security child benefits
+    18-25 : Unsubsidized student loans : Parent's health plan to 26 : Unemployment : Voting
+    26-61 : Unemployment : Child Tax Credit : SSDI : Earn 40 work credits
     62-64 : Early Social Security : Survivor benefits from 60
-    65+ : Medicare : SSI for low-income seniors : Extra Help
+    65+ : Medicare : Social Security
     67 : Full Social Security
     70 : Maximum Social Security
+```
+
+```mermaid
+timeline
+    title Low income only (in addition)
+    Pregnancy : Pregnancy Medicaid : WIC
+    0-4 : Medicaid / CHIP : WIC : SNAP : Early Head Start and Head Start
+    5-17 : School meals : Medicaid / CHIP : SNAP : SSI if disabled
+    18-25 : Pell Grants : Work-study : SNAP : Medicaid
+    26-61 : EITC : SNAP : Medicaid : ACA subsidies : TANF, housing aid, LIHEAP, Lifeline
+    62-64 : Same as 26-61
+    65+ : SSI : Medicare Savings Programs : Extra Help : Medicaid long-term care
+    67 : Same as 65+
+    70 : Same as 65+
 ```
 
 ---
