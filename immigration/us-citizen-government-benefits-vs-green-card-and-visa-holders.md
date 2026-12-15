@@ -46,6 +46,42 @@ flowchart TD
 
 ---
 
+## Benefits by Age
+
+Most programs are tied to a stage of life. This table shows what a US citizen can get at each age.
+
+- **Any income** lists benefits that don't depend on income. A higher-income family gets only these.
+- **Low income only** lists the extra need-based programs. A low-income family gets **both columns**.
+
+"Low income" roughly means under **130–200% of the poverty line** (about **$42,900–$66,000** a year for a family of 4). Each program sets its own limit.
+
+| Age | Any income (including higher income) | Low income only (in addition) | Notes |
+|---|---|---|---|
+| **Before birth (pregnancy)** | Employer or Marketplace health insurance (no federal program) | **Pregnancy Medicaid**, **WIC** for the mother | Pregnancy Medicaid has higher income limits than adult Medicaid in most states, often around 185–200% of poverty, and covers **12 months postpartum** in nearly every state. |
+| **0–4** | **Child Tax Credit** ($2,200 per child; phases out above **$200,000** single or **$400,000** joint) | **Medicaid / CHIP**, **WIC** (until age 5), **SNAP** for the household, **Early Head Start** (0–3) and **Head Start** (3–5), **EITC** for working parents | A baby needs an **SSN** for the parents to claim the CTC. You can request one at the hospital when you register the birth. |
+| **5–17** | **Free public school (K–12)**, **Child Tax Credit** (through age **16**), **Social Security child benefits** if a parent retired, became disabled, or died | **Free or reduced-price school meals**, **Medicaid / CHIP**, **SNAP**, **SSI** for a child with a severe disability | Families above the school-meal limits can still buy meals at full price. |
+| **18–25** | **Federal student loans** (Direct Unsubsidized), **unemployment** after a job loss, staying on a **parent's health plan until 26**, **voting** | **Pell Grants**, **subsidized student loans** and **work-study**, **SNAP**, **Medicaid**, **EITC** from age **25** without children (any age with a qualifying child) | Former foster youth can keep Medicaid until 26. Men must register for **Selective Service** at 18. |
+| **26–61** | **Unemployment**, **SSDI** if disabled, **Child Tax Credit** | **EITC**, **SNAP**, **Medicaid**, **ACA Marketplace subsidies** (100–400% of poverty), **TANF**, **housing aid**, **LIHEAP**, **Lifeline** | This is when you **earn your 40 Social Security credits**. SNAP time limits apply to adults without children under 14, and Medicaid work rules apply to expansion adults from 2027. |
+| **62–64** | **Social Security retirement** (reduced if taken early), **survivor benefits** from **60** (50 if disabled), plus the row above | Same as the row above | Claiming at 62 cuts your benefit by about **30%** for life if your full retirement age is 67. Medicare hasn't started yet, so you need other coverage until 65. |
+| **65+** | **Medicare** Parts A, B, and D (higher earners pay more for Parts B and D through IRMAA), **Social Security** | **SSI** (no disability needed), **Medicare Savings Programs** to pay Part B premiums, **Extra Help** for drug costs, **Medicaid** for long-term care | Sign up for Medicare during the **7-month window** around your 65th birthday to avoid lifetime penalties. Medicaid work requirements and SNAP time limits no longer apply. |
+| **67** | **Full Social Security retirement benefit** (born 1960 or later) | Same as 65+ | The earnings test stops at full retirement age, so you can work without benefits being withheld. |
+| **70** | **Maximum Social Security benefit** | Same as 65+ | Delaying past 67 adds **8% a year** until 70. There's no gain from waiting longer. |
+| **Any age, if disabled** | **SSDI** (with enough work credits), **Medicare** after 24 months on SSDI | **SSI**, **Medicaid** | Disability benefits switch to retirement benefits automatically at full retirement age. |
+
+```mermaid
+timeline
+    title Main benefits by age for a US citizen
+    Pregnancy-4 : Medicaid / CHIP : WIC : Head Start : Child Tax Credit
+    5-17 : Public school : School meals : CHIP : Child Tax Credit
+    18-25 : Pell Grants and student loans : Parent's health plan to 26 : Voting
+    26-61 : EITC : Unemployment : ACA subsidies : Earn 40 work credits
+    62-64 : Early Social Security : Survivor benefits from 60
+    65+ : Medicare : SSI for low-income seniors : Extra Help
+    67-70 : Full Social Security at 67 : Maximum at 70
+```
+
+---
+
 ## Health Coverage
 
 | Program | Who qualifies | Key 2026–2027 facts |
